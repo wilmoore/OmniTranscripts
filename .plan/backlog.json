@@ -11,8 +11,9 @@
       "source": "/pro:feature",
       "sourceBranch": "feat/transcribe-progress-meter",
       "createdAt": "2026-11-09T05:12:44Z",
-      "status": "completed",
+      "status": "resolved",
       "completedAt": "2026-11-09T05:17:48Z",
+      "resolvedAt": "2026-12-11T16:39:13Z",
       "completionEvidence": "Added optional engine stage callbacks, a CLI --progress/-p spinner meter on stderr, Make PROGRESS=1 forwarding, clipboard-safe documentation, regression tests, and cached native verification with transcript-only stdout."
     },
     {
